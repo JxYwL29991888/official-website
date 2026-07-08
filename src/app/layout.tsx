@@ -27,6 +27,9 @@ export const metadata: Metadata = {
     "China logistics",
     "procurement",
   ],
+  icons: {
+    icon: "/enterprise-logo.svg",
+  },
   openGraph: {
     title: "Shengsuan Electronic Technology (Heze) Co., Ltd. — China Sourcing & Supply Chain Specialist",
     description:
